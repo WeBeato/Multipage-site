@@ -1,4 +1,5 @@
-import { BrowserRouter, Router, Route, Routes, Link, NavLink } from 'react-router-dom';
+import { BrowserRouter, Route, Routes, NavLink, Navigate } from 'react-router-dom';
+import { useState } from 'react';
 import './App.css';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -6,6 +7,7 @@ import Contact from './pages/Contact';
 import Articles from './pages/Articles';
 
 function App() {
+  const [loggedIn] = useState(false);
   return (
     <div className="App">
       <BrowserRouter>
@@ -21,6 +23,11 @@ function App() {
           <Route path='/about' element={<About />} />
           <Route path='/contact' element={<Contact />} />
           <Route path='/articles/:id' element={<Articles />} />
+          <Route
+            path='/webeato'
+            element={loggedIn ? <p>Hello Webeato</p> : <Navigate to='/' />}
+          />
+          <Route path='*' element={<Navigate to='/' />} />
         </Routes>
 
       </BrowserRouter>

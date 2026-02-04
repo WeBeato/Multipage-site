@@ -1,10 +1,18 @@
-import { useParams } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router-dom';
 import { useFetch } from "../hooks/useFetch";
+import { useEffect } from 'react';
 
 export default function Articles() {
     const { id } = useParams();
     const url = 'http://localhost:3000/articles/' + id;
     const { data: article, isLoading, error } = useFetch(url);
+    const navigate = useNavigate();
+
+    useEffect(() => {
+        if (error) {
+            setTimeout(() => navigate('/'), 1000);
+        }
+    }, [error])
 
     return (
         <div>

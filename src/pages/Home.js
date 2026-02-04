@@ -1,8 +1,21 @@
+import { useFetch } from "../hooks/useFetch";
+import './Home.css';
+
 export default function Home() {
+    const { data: articles, isLoading, error } = useFetch('http://localhost:3000/articles')
+
     return (
-        <div>
-            <h2>Home Page</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia quos praesentium tempora hic. Atque reprehenderit nulla magnam natus architecto quod hic officia odio! Ratione libero exercitationem quidem velit error nam.</p>
+        <div className="home">
+            <h2>Articles</h2>
+            {isLoading && <div>Loading...</div>}
+            {error && <div>{error}</div>}
+
+            {articles && articles.map(article => (
+                <div key={article.id} className="card">
+                    <h3>{article.title}</h3>
+                    <p>{article.author}</p>
+                </div>
+            ))}
         </div>
     )
 }

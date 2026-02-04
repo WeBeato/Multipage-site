@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "Welcome to the site",
+      "author": "Webeato",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi dolorum, non voluptate commodi, quo cum numquam reiciendis beatae praesentium quasi eius! Nisi aspernatur fugit error perferendis beatae voluptates alias accusantium?"
+    },
+    {
+      "id": "2",
+      "title": "5 React tips for beginners",
+      "author": "Webeato",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi dolorum, non voluptate commodi, quo cum numquam reiciendis beatae praesentium quasi eius! Nisi aspernatur fugit error perferendis beatae voluptates alias accusantium?"
+    },
+    {
+      "id": "3",
+      "title": "VSCode best packages",
+      "author": "Mohammad",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi dolorum, non voluptate commodi, quo cum numquam reiciendis beatae praesentium quasi eius! Nisi aspernatur fugit error perferendis beatae voluptates alias accusantium?"
+    }
+  ]
+}
